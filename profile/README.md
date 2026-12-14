@@ -3,7 +3,7 @@
 # NexionX
 ### **Connect. • Secure. • Innovate.**
 
-<a href="https://linkedin.com"><strong>🔗 Connect with NexionX on LinkedIn</strong></a>
+<a href="https://www.linkedin.com/company/nexionx"><strong>🔗 Connect with NexionX on LinkedIn</strong></a>
 
 **Official Engineering & Client Demo Hub**  
 Delivering modern, scalable, and secure digital solutions across **Web Development**, **Cyber Security**, **UI/UX Design**, and **SysAdmin**.
