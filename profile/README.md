@@ -37,7 +37,7 @@ Whether you are reviewing a custom web application, exploring a design system, o
 ### 📬 Get in Touch
 Interested in starting a project or have feedback on a demo?  
 * **LinkedIn:** [https://linkedin.com](https://www.linkedin.com/company/nexionx)
-* **Email:** `contact.nexionx@gmail.com` *(replace with your official email)*
+* **Email:** `contact.nexionx@gmail.com` 
 
 <div align="center">
   <sub>© 2026 NexionX. Connect. Secure. Innovate.</sub>
